@@ -21,7 +21,7 @@ Lee el repositorio https://github.com/inematds/short-tira (el README completo) y
 
 Con mi sí: descarga el repositorio en una carpeta mía, revisa si tengo Python 3.10 o más nuevo y ffmpeg, instala lo que falte mostrándome antes el comando, y ejecuta las pruebas.
 
-Después arma mi primer short conmigo. Pregunta cuál es mi video largo y pide la portada, el título, la duración, las fotos y su texto o transcripción. Elige de tres a cinco frases del comienzo de la historia, sin contar el final, y muéstramelas antes de armar. Usa solo hechos que estén en mi material. Si la foto no muestra el momento de la frase, dilo en el pie de foto.
+Después arma mi primer short conmigo. Pregunta cuál es mi video largo y pide la portada, el título, la duración, las fotos y su texto o transcripción. Elige de tres a cinco frases del momento más fuerte de la historia, sin contar el final, y muéstramelas antes de armar. Usa solo hechos que estén en mi material. Si la foto no muestra el momento de la frase, dilo en el pie de foto.
 
 Genera la hoja de cuadros y muéstramela. Haz el video solo después de que yo apruebe la hoja. No publiques nada.
 ```
@@ -72,6 +72,13 @@ python3 tira.py exemplo/short.json --render    # exemplo/short.mp4 y exemplo/sho
       "manchete": [["APARECIÓ", "branco"], ["UN FANTASMA", "amarelo"]],
       "fala": "La frase que dice la voz y que se ilumina en la pantalla.",
       "voz": "voz/1.wav"
+    },
+    {
+      "foto": "fotos/2.jpg",
+      "legenda": "lo que muestra la segunda foto",
+      "manchete": [["SUBIÓ", "branco"], ["AL FUERTE", "amarelo"]],
+      "fala": "La segunda frase. Hacen falta al menos dos escenas.",
+      "voz": "voz/2.wav"
     }
   ],
   "fecho": {
@@ -98,7 +105,7 @@ python3 tira.py exemplo/short.json --render    # exemplo/short.mp4 y exemplo/sho
 ## El proceso, de principio a fin
 
 1. 🧠 Elegir el video largo y separar portada, título, duración y fotos.
-2. 🧠 Escribir de 3 a 5 frases del comienzo de la historia, sin contar el final.
+2. 🧠 Escribir de 3 a 5 frases del momento más fuerte de la historia, sin contar el final.
 3. 🧠 Grabar o generar la voz, un archivo por frase (opcional).
 4. ⚙️ `python3 tira.py short.json --alinha` (opcional, con voz).
 5. ⚙️ `python3 tira.py short.json --folha` y 🧠 revisar los cuadros.

@@ -21,7 +21,7 @@ Read the repository https://github.com/inematds/short-tira (the whole README) an
 
 Once I say yes: download the repository into a folder of mine, check whether I have Python 3.10 or newer and ffmpeg, install whatever is missing, showing me the command first, and run the tests.
 
-Then put together my first short with me. Ask which one is my long video and ask for its cover, title, length, photos and its text or transcript. Choose three to five sentences from the beginning of the story, without giving away the ending, and show them to me before building. Use only facts that are in my material. If the photo doesn't show the moment in the sentence, say so in the caption.
+Then put together my first short with me. Ask which one is my long video and ask for its cover, title, length, photos and its text or transcript. Choose three to five sentences from the strongest moment of the story, without giving away the ending, and show them to me before building. Use only facts that are in my material. If the photo doesn't show the moment in the sentence, say so in the caption.
 
 Generate the frame sheet and show it to me. Only make the video after I approve the sheet. Don't publish anything.
 ```
@@ -72,6 +72,13 @@ python3 tira.py exemplo/short.json --render    # exemplo/short.mp4 and exemplo/s
       "manchete": [["A GHOST", "branco"], ["APPEARED", "amarelo"]],
       "fala": "The sentence the voice says and that lights up on screen.",
       "voz": "voz/1.wav"
+    },
+    {
+      "foto": "fotos/2.jpg",
+      "legenda": "what the second photo shows",
+      "manchete": [["HE CLIMBED", "branco"], ["THE FORT", "amarelo"]],
+      "fala": "The second sentence. You need at least two scenes.",
+      "voz": "voz/2.wav"
     }
   ],
   "fecho": {
@@ -98,7 +105,7 @@ python3 tira.py exemplo/short.json --render    # exemplo/short.mp4 and exemplo/s
 ## The process, from start to finish
 
 1. 🧠 Choose the long video and set aside the cover, title, length and photos.
-2. 🧠 Write 3 to 5 sentences from the beginning of the story, without giving away the ending.
+2. 🧠 Write 3 to 5 sentences from the strongest moment of the story, without giving away the ending.
 3. 🧠 Record or generate the voice, one file per sentence (optional).
 4. ⚙️ `python3 tira.py short.json --alinha` (optional, with voice).
 5. ⚙️ `python3 tira.py short.json --folha` and 🧠 check the frames.
