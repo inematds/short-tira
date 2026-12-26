@@ -1,0 +1,84 @@
+#!/usr/bin/env python3
+"""Testes do short "tira", sem rede e sem IA. Rodar: python3 testes/teste.py"""
+import json, subprocess, sys, tempfile, unittest
+from pathlib import Path
+
+RAIZ = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(RAIZ))
+import tira
+
+EX = RAIZ / "exemplo/short.json"
+
+
+def roda(plano, *op):
+    r = subprocess.run([sys.executable, str(RAIZ / "tira.py"), str(plano), *op], capture_output=True, text=True)
+    return r.returncode, r.stdout + r.stderr
+
+
+class Tira(unittest.TestCase):
+    def plano(self, tmp, muda):
+        J = json.loads(EX.read_text(encoding="utf-8"))
+        for p in J["paradas"]:
+            p["foto"] = str(EX.parent / p["foto"])
+        for p in J["paradas"] + [J["fecho"]]:
+            p.pop("voz", None), p.pop("tempos", None)
+        J["fecho"]["capa"] = str(EX.parent / J["fecho"]["capa"])
+        muda(J)
+        a = Path(tmp) / "short.json"
+        a.write_text(json.dumps(J), encoding="utf-8")
+        return a
+
+    def test_uma_foto_por_vez(self):
+        """parada: nada da próxima cena aparece embaixo"""
+        J = tira.carrega(EX)
+        q = tira.quadro(J, J["P"][1]["fim"] - .5)
+        self.assertEqual({q.getpixel((x, y)) for x in (10, 540, 1070) for y in (1700, 1800, 1919)}, {tira.PRETO})
+
+    def test_texto_fora_da_foto(self):
+        J = tira.carrega(EX)
+        self.assertGreater(tira.TOPO + tira.FOTO, 1000)
+        for p in J["P"][:-1]:
+            tm, ls, tf, fr = tira.arruma(tira.manchete(p), p["fala"])
+            self.assertLessEqual(tira.FOTO + 92 + sum(map(len, ls)) * tm * 1.04 + 30 + len(fr) * tf * 1.32, tira.Y_FIM + 1)
+
+    def test_palavras_acendem_em_ordem(self):
+        for p in tira.carrega(EX)["P"]:
+            self.assertEqual(p["palavras"], sorted(p["palavras"]))
+            self.assertEqual(len(p["palavras"]), len(p["fala"].split()))
+
+    def test_sem_voz_o_tempo_sai_do_texto(self):
+        with tempfile.TemporaryDirectory() as t:
+            J = tira.carrega(self.plano(t, lambda J: None))
+            self.assertTrue(12 < J["total"] < 30)
+
+    def test_folha(self):
+        with tempfile.TemporaryDirectory() as t:
+            rc, txt = roda(EX, "--folha", "--saida", t)
+            self.assertEqual(rc, 0, txt)
+            self.assertTrue((Path(t) / "folha.jpg").exists())
+
+    def test_erros_dizem_o_que_falta(self):
+        def longa(J): J["paradas"][0]["fala"] = "extraordinariamente " * 22
+        def sem(J): J["paradas"][0].pop("manchete")
+        def foto(J): J["paradas"][1]["foto"] = "nada.jpg"
+        def demais(J): J["paradas"] *= 4
+        for muda, espera in ((longa, "texto grande demais"), (sem, 'falta "manchete" na parada 1'), (foto, "arquivo não encontrado"), (demais, "de 2 a 8 paradas")):
+            with tempfile.TemporaryDirectory() as t:
+                rc, txt = roda(self.plano(t, muda), "--folha")
+                self.assertNotEqual(rc, 0)
+                self.assertIn(espera, txt)
+
+    def test_render(self):
+        """o MP4 do exemplo: tamanho, duração e som"""
+        with tempfile.TemporaryDirectory() as t:
+            rc, txt = roda(EX, "--render", "--saida", t)
+            self.assertEqual(rc, 0, txt)
+            i = json.loads(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "stream=codec_type,width,height:format=duration", "-of", "json", f"{t}/short.mp4"], capture_output=True, text=True).stdout)
+            v = next(s for s in i["streams"] if s["codec_type"] == "video")
+            self.assertEqual((v["width"], v["height"]), (1080, 1920))
+            self.assertTrue(any(s["codec_type"] == "audio" for s in i["streams"]))
+            self.assertAlmostEqual(float(i["format"]["duration"]), tira.carrega(EX)["total"], delta=.2)
+
+
+if __name__ == "__main__":
+    unittest.main()

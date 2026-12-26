@@ -1,0 +1,123 @@
+{
+  "serie": "Memórias de Aventura",
+  "numero": "#323",
+  "linha": "Nei Maldaner · Quebec, Canadá, outubro de 2008",
+  "paradas": [
+    {
+      "foto": "fotos/4-castelo-com-lua.jpg",
+      "legenda": "castelo de Quebec, foto da viagem em 2008",
+      "manchete": [
+        [
+          "APARECEU",
+          "branco"
+        ],
+        [
+          "UM FANTASMA",
+          "amarelo"
+        ]
+      ],
+      "fala": "O Nei fotografava o castelo com a lua quando apareceu um fantasma.",
+      "voz": "voz/1.wav",
+      "tempos": [
+        0.0,
+        0.08,
+        0.3,
+        1.02,
+        1.1,
+        1.58,
+        1.74,
+        1.88,
+        2.18,
+        2.44,
+        2.94,
+        3.06
+      ]
+    },
+    {
+      "foto": "fotos/1-castelo-e-rio.jpg",
+      "legenda": "o castelo e o rio, vistos do forte",
+      "manchete": [
+        [
+          "ELE SUBIU",
+          "branco"
+        ],
+        [
+          "O FORTE",
+          "amarelo"
+        ]
+      ],
+      "fala": "Horas antes, ele tinha subido o forte para ver o castelo lá do alto.",
+      "voz": "voz/2.wav",
+      "tempos": [
+        0.0,
+        0.28,
+        0.86,
+        1.14,
+        1.32,
+        1.76,
+        1.84,
+        2.14,
+        2.42,
+        2.62,
+        2.68,
+        3.12,
+        3.26,
+        3.42
+      ]
+    },
+    {
+      "foto": "fotos/3-entardecer.jpg",
+      "legenda": "fim de tarde em Quebec",
+      "manchete": [
+        [
+          "SEM PRESSA",
+          "branco"
+        ],
+        [
+          "DE IR EMBORA",
+          "amarelo"
+        ]
+      ],
+      "fala": "O sol foi embora, as luzes se acenderam, e ele não tinha pressa de sair dali.",
+      "voz": "voz/3.wav",
+      "tempos": [
+        0.0,
+        0.08,
+        0.24,
+        0.44,
+        1.24,
+        1.38,
+        1.68,
+        1.76,
+        2.6,
+        2.74,
+        2.84,
+        3.0,
+        3.26,
+        3.7,
+        3.78,
+        4.0
+      ]
+    }
+  ],
+  "fecho": {
+    "capa": "capa.jpg",
+    "duracao": "3:07",
+    "chamada": [
+      "VÍDEO COMPLETO",
+      "NO CANAL"
+    ],
+    "titulo": "Quebec ao pôr do sol: castelo, forte e um fantasma na saída do jantar",
+    "perfil": "@aventurasinema",
+    "fala": "O vídeo completo está no canal.",
+    "voz": "voz/fecho.wav",
+    "tempos": [
+      0.0,
+      0.1,
+      0.26,
+      0.6,
+      0.92,
+      1.04
+    ]
+  }
+}
