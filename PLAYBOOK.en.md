@@ -27,7 +27,7 @@ short-tira/
 | Fixed header | 236 px at the top | says the series and whose story it is, at any second |
 | Photo | 1080x770, full width | a landscape photo shows up large, with no blur on the sides |
 | Text | from line 1040 to 1562, left of column 944 | off the photo and away from YouTube's buttons and title |
-| Scrolling | the whole screen, in 0.52 s | one photo at a time; the next one only comes in when the strip scrolls |
+| Scrolling | the whole screen, in 0.52 s | one photo at a time; the next one only comes in after the previous one is completely out |
 | Ending | real cover, real length, title | people recognize the video when they get to the channel |
 
 ## 3. The building order

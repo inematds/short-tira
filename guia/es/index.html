@@ -542,7 +542,7 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <p class="mut">Necesitas una computadora con Python y ffmpeg, dos programas gratuitos. Tu IA los instala cuando le das el sí.</p>
 <div id="exemplo" style="margin-top:44px"><h2>Un short hecho con el kit</h2>
 <p class="sub">Son 16 segundos, con tres fotos de un viaje a Quebec. Cuando cambia la frase, la tira avanza a la foto siguiente. La voz se genera en la computadora. Este es el ejemplo que viene en la carpeta.</p>
-<video class="ex" controls playsinline preload="none" poster="assets/exemplo.jpg" src="../assets/exemplo.mp4" width="1080" height="1920" aria-label="Short de ejemplo sobre un viaje a Quebec"></video></div>
+<video class="ex" controls playsinline preload="none" poster="../assets/exemplo.jpg" src="../assets/exemplo.mp4" width="1080" height="1920" aria-label="Short de ejemplo sobre un viaje a Quebec"></video></div>
 <p class="analogia"><b>Como en el día a día:</b> la tira de fotos de una cabina: una foto debajo de la otra, y la historia se cuenta de arriba abajo.</p>
 </div></div></section>
 
@@ -607,7 +607,7 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <h4 class="faca-t">Elige las frases con tu IA en una conversación</h4></div>
 <ol class="faz">
 <li><div><h5>Tú le pides a la IA</h5><p>“Lee el texto de mi video largo y encuentra el momento más fuerte. Escribe cuatro frases cortas que empiecen por él, solo con hechos del texto, sin contar el final.”</p></div><div><h5>Aparece</h5><p>Cuatro frases, cada una con el fragmento de tu texto de donde salió.</p></div><div><h5>Si sale mal</h5><p>Si la IA adornó o cambió el orden de los hechos, pide: “muestra el fragmento original de cada frase”. La frase sin fragmento se quita.</p></div></li>
-<li><div><h5>Tú le pides a la IA</h5><p>“Ahora ponle a cada frase un titular de dos a cinco palabras, que se entienda solo.”</p></div><div><h5>Aparece</h5><p>Parejas de frase y titular, listas para la pantalla.</p></div><div><h5>Si sale mal</h5><p>Si el titular es demasiado largo, el programa se detiene y muestra el aviso <code>texto demasiado grande para la pantalla</code>. Acórtalo e inténtalo de nuevo.</p></div></li>
+<li><div><h5>Tú le pides a la IA</h5><p>“Ahora ponle a cada frase un titular de dos a cinco palabras, que se entienda solo.”</p></div><div><h5>Aparece</h5><p>Parejas de frase y titular, listas para la pantalla.</p></div><div><h5>Si sale mal</h5><p>Si el titular es demasiado largo, el programa se detiene y muestra el aviso <code>texto grande demais para a tela</code> (texto demasiado grande para la pantalla; los avisos del programa salen en portugués). Acórtalo e inténtalo de nuevo.</p></div></li>
 </ol>
 <div class="quiz"><h4>Comprueba si quedó claro</h4>
 <p>Marta tiene un video de 12 minutos sobre una travesía en barco en la que el motor se paró de noche. ¿Con qué frase empieza su short?</p>
@@ -639,10 +639,10 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <h4 class="faca-t">Une cada foto con su frase y revisa antes de hacer el video</h4></div>
 <ol class="faz">
 <li><div><h5>Le pides a la IA</h5><p>“Mira mis fotos y sugiere una para cada frase. Di qué muestra la foto y escribe el pie de foto cuando sea de otro momento o de otro lugar.”</p></div><div><h5>Aparece</h5><p>La lista con frase, foto y pie de foto.</p></div><div><h5>Si sale mal</h5><p>Si hay personas que no sabes quiénes son, cambia la foto por una de un paisaje o de un objeto.</p></div></li>
-<li><div><h5>Le pides a la IA</h5><p>“Genera la hoja de fotogramas y muéstramela.”</p></div><div><h5>Aparece</h5><p>Una sola imagen, con el comienzo y el final de cada escena. El programa avisa: <code>el short durará 16,4 s</code>.</p></div><div><h5>Si sale mal</h5><p>Si una foto quedó con un rostro cortado, pide subir o bajar el recorte de esa foto.</p></div></li>
+<li><div><h5>Le pides a la IA</h5><p>“Genera la hoja de fotogramas y muéstramela.”</p></div><div><h5>Aparece</h5><p>Una sola imagen, con el comienzo y el final de cada escena. El programa avisa: <code>o short terá 16.4 s</code> (el short durará 16,4 s).</p></div><div><h5>Si sale mal</h5><p>Si una foto quedó con un rostro cortado, pide subir o bajar el recorte de esa foto.</p></div></li>
 </ol>
 <div class="quiz"><h4>Comprueba si quedó claro</h4>
-<p>El titular del short dice “Paulo”. La segunda escena muestra un auto en llamas que era de otro piloto. ¿Qué falta?</p>
+<p>El encabezado del short dice “Paulo”. La segunda escena muestra un auto en llamas que era de otro piloto. ¿Qué falta?</p>
 <div class="ops"><button type="button" data-q="El tamaño no lo resuelve: la duda es de quién es el auto.">Un titular más grande</button><button type="button" data-q="Es de la misma carrera, pero el nombre de arriba hace parecer que el auto era de Paulo.">Nada, la foto es de la misma carrera</button><button type="button" data-q="ok|Correcto. Con el nombre de Paulo arriba, todos pensarían que el auto era suyo. Esto pasó en un short de nuestra serie, y la revisión lo detectó.">El nombre del otro piloto en el pie de foto</button></div>
 <p class="dito" aria-live="polite"></p></div>
 <div class="fundo"><h4>Más a fondo</h4>
@@ -670,7 +670,7 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <div class="faca-cab"><p class="kicker">Cómo hacerlo</p>
 <h4 class="faca-t">Termina el video y publica en el orden correcto</h4></div>
 <ol class="faz">
-<li><div><h5>Tú le pides a la IA</h5><p>“Arma el final con esta miniatura, este título y esta duración, y haz el video.”</p></div><div><h5>Aparece</h5><p>El aviso <code>listo</code>, con la ubicación del archivo y cuántos segundos dura.</p></div><div><h5>Si algo sale mal</h5><p>Si aparece <code>archivo no encontrado</code>, la miniatura o la foto tiene otro nombre. El aviso dice cuál.</p></div></li>
+<li><div><h5>Tú le pides a la IA</h5><p>“Arma el final con esta miniatura, este título y esta duración, y haz el video.”</p></div><div><h5>Aparece</h5><p>El aviso <code>pronto</code> (listo), con la ubicación del archivo y cuántos segundos dura.</p></div><div><h5>Si algo sale mal</h5><p>Si aparece <code>arquivo não encontrado</code> (archivo no encontrado), la miniatura o la foto tiene otro nombre. El aviso dice cuál.</p></div></li>
 <li><div><h5>Tú haces</h5><p>Publica primero el video largo. Después publica el short, con la dirección del video largo en la descripción.</p></div><div><h5>Aparece</h5><p>El short publicado, invitando a ver un video que ya existe.</p></div><div><h5>Si algo sale mal</h5><p>Si el video largo se atrasó, no publiques todavía el short: la voz dice que el video está en el canal.</p></div></li>
 </ol>
 <div class="quiz"><h4>Comprueba si quedó claro</h4>
@@ -740,9 +740,9 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <section id="custos"><div class="wrap">
 <p class="kicker">Cuánto cuesta</p>
 <h2>Qué es gratis y qué consume IA</h2>
-<p class="sub">La guía y el kit son gratis, y armar el short no usa IA ni servicios pagos. Solo la ayuda de la IA, que es opcional, consume la suscripción de Claude o de ChatGPT que ya tienes. Revisa su precio en el sitio oficial. Aquí nada cobra por uso.</p>
+<p class="sub">La guía y el kit son gratis, y armar el short no usa IA ni servicios pagos. Solo la ayuda de la IA, que es opcional, cuenta para el límite de la suscripción de Claude o de ChatGPT que ya tienes. Revisa su precio en el sitio oficial. Aquí nada cobra por uso.</p>
 <div class="cu-g">
-<div class="cu-c"><h3>🧠 IA, opcional</h3><p>Claude Code o Codex instala el kit, sugiere frases y arma el plan contigo. Consume el límite de tu plan.</p></div>
+<div class="cu-c"><h3>🧠 IA, opcional</h3><p>Claude Code o Codex instala el kit, sugiere frases y arma el plan contigo. Cuenta para el límite de tu plan.</p></div>
 <div class="cu-c"><h3>⚙️ Programa, sin IA</h3><p>La hoja y el video se hacen en tu computadora, sin internet.</p></div>
 <div class="cu-c"><h3>🔌 Servicio pago</h3><p>Ninguno.</p></div>
 </div>

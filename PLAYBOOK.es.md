@@ -27,7 +27,7 @@ short-tira/
 | Encabezado fijo | 236 px arriba | dice la serie y de quién es la historia, en cualquier segundo |
 | Foto | 1080x770, en todo el ancho | la foto horizontal se ve grande y sin zonas borrosas a los lados |
 | Texto | de la línea 1040 a la 1562, a la izquierda de la columna 944 | fuera de la foto y lejos de los botones y del título de YouTube |
-| Desplazamiento | la pantalla entera, en 0,52 s | una foto a la vez; la siguiente solo entra cuando la tira se desplaza |
+| Desplazamiento | la pantalla entera, en 0,52 s | una foto a la vez; la siguiente solo entra cuando la anterior ya salió por completo |
 | Cierre | portada real, duración real, título | la persona reconoce el video cuando llega al canal |
 
 ## 3. El orden de construcción

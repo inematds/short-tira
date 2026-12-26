@@ -37,7 +37,7 @@ This kit is for making a short from the material you already have. For that, you
 - **The program (`tira.py`):** builds the frame sheet and the finished video, in 1080x1920.
 - **The example (`exemplo/`):** a complete short, with photos, voice and the plan for you to copy. The photos are from a trip Nei Maldaner took to Quebec, in 2008.
 - **The tests (`testes/`):** check the size, the length, the sound and whether the text stays off the photo.
-- **The playbook (`PLAYBOOK.md`):** how to build the program from an empty folder and attach a short to each new video.
+- **The playbook (`PLAYBOOK.en.md`):** how to build the program from an empty folder and attach a short to each new video.
 - **The Sora font (`fontes/`):** the typeface used on screen, free to use.
 
 ---
@@ -86,6 +86,7 @@ python3 tira.py exemplo/short.json --render    # exemplo/short.mp4 and exemplo/s
     "duracao": "3:07",
     "titulo": "The title of the long video",
     "perfil": "@yourchannel",
+    "chamada": ["FULL VIDEO", "ON THE CHANNEL"],
     "fala": "The full video is on the channel.",
     "voz": "voz/fecho.wav"
   },

@@ -28,7 +28,7 @@ Genera la hoja de cuadros y muéstramela. Haz el video solo después de que yo a
 
 ## Cuánto cuesta
 
-El programa es gratis, funciona en tu computadora y no usa IA ni ningún servicio de pago. Si le pides ayuda a Claude Code o a Codex, se gasta la suscripción que ya tienes.
+El programa es gratis, funciona en tu computadora y no usa IA ni ningún servicio de pago. Si le pides ayuda a Claude Code o a Codex, cuenta para el límite de la suscripción que ya tienes.
 
 ## Qué incluye el kit
 
@@ -86,6 +86,7 @@ python3 tira.py exemplo/short.json --render    # exemplo/short.mp4 y exemplo/sho
     "duracao": "3:07",
     "titulo": "El título del video largo",
     "perfil": "@tucanal",
+    "chamada": ["VIDEO COMPLETO", "EN EL CANAL"],
     "fala": "El video completo está en el canal.",
     "voz": "voz/fecho.wav"
   },

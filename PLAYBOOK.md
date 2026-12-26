@@ -27,7 +27,7 @@ short-tira/
 | Cabeçalho fixo | 236 px no alto | diz a série e de quem é a história, em qualquer segundo |
 | Foto | 1080x770, na largura toda | foto deitada aparece grande e sem borrão dos lados |
 | Texto | da linha 1040 até a 1562, à esquerda da coluna 944 | fora da foto e longe dos botões e do título do YouTube |
-| Rolagem | a tela inteira, em 0,52 s | uma foto por vez; a próxima só entra quando a tira rola |
+| Rolagem | a tela inteira, em 0,52 s | uma foto por vez; a próxima só entra depois que a anterior sai inteira |
 | Fecho | capa real, duração real, título | a pessoa reconhece o vídeo quando chega ao canal |
 
 ## 3. A ordem de construção
