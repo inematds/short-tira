@@ -486,6 +486,7 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 /* desenho pronto: .ops[data-grupo] com botões data-ver, e um [data-caso] para cada combinação */
 .lab [data-grupo]+[data-grupo]{margin-top:10px}.lab [data-caso]{margin-top:18px}.lab [data-caso] p{margin:8px 0 0;max-width:42em}
 #custos .cu-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:24px}#custos .cu-c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0}#custos .cu-c h3{margin:0 0 8px;font-size:1.05rem}#custos .cu-c p{margin:0;color:var(--mut)}#custos .cu-t{margin-top:24px;border:1px solid var(--line);border-radius:14px;overflow:hidden}#custos table{width:100%;min-width:0;border-collapse:collapse;margin:0}#custos th,#custos td{text-align:left;vertical-align:top;padding:12px 14px;border:0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}#custos tr:last-child td{border-bottom:0}#custos td:nth-child(n+3){color:var(--mut)}#custos .cu-n{margin-top:16px;color:var(--mut)}@media(max-width:640px){#custos tr:first-child{display:none}#custos tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}#custos tr:last-child{border-bottom:0}#custos td{display:block;padding:2px 0;border:0}#custos td:first-child{font-weight:700}#custos td:nth-child(n+3)::before{content:attr(data-l) ': ';font-weight:600}}#custos code{display:inline-block;max-width:100%;overflow-wrap:anywhere}
+#importantes h2+.questao{margin-top:30px}
 .ex{display:block;width:min(100%,330px);height:auto;aspect-ratio:9/16;background:#000;border-radius:14px;margin:18px 0 8px}
 .duo{display:grid;grid-template-columns:200px minmax(0,1fr);gap:22px;align-items:center}.duo img{width:100%;height:auto;border-radius:10px;display:block}
 @media(max-width:560px){.duo{grid-template-columns:1fr}.duo img{max-width:210px}}
@@ -508,12 +509,12 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <header class="hero" id="top"><div class="wrap">
 <div class="h-top">
 <h1>
-<span class="marcao"><span class="nm">Short em tira</span> <span class="esp">Fotos y frases se vuelven un video vertical</span></span><span class="vh">: </span>
-<span class="manchete"><span class="l">Tu video largo está listo.</span> <span class="l">Poca gente llega a él.</span> <span class="l">Haz un short guía.</span></span>
+<span class="marcao"><span class="nm">Short en tira</span> <span class="esp">Fotos y frases se vuelven un video vertical</span></span><span class="vh">: </span>
+<span class="manchete"><span class="l">Tu video largo está listo.</span> <span class="l">Poca gente llega a él.</span> <span class="l">Haz un short que guíe ahí.</span></span>
 </h1>
-<p class="lead">Eliges tres o cuatro fotos y escribes frases cortas. Short em tira arma un video vertical de 15 a 25 segundos, que termina con la portada y el título de tu video largo.</p>
+<p class="lead">Eliges tres o cuatro fotos y escribes frases cortas. Short en tira arma un video vertical de 15 a 25 segundos, que termina con la portada y el título de tu video largo.</p>
 </div>
-<figure class="f2"><img alt="Banner de Short em tira: tus fotos se vuelven un short que lleva a tu video largo" height="788" src="../assets/banner-es.jpg" width="1400"/></figure>
+<figure class="f2"><img alt="Banner de Short en tira: tus fotos se vuelven un short que lleva a tu video largo" height="788" src="../assets/banner-es.jpg" width="1400"/></figure>
 <div class="h-bot">
 <div class="cta">
 <a class="btn" href="#comecar">Copiar la instrucción y empezar</a>
@@ -525,7 +526,7 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Una foto a la vez, con el texto siempre fuera de ella.</span></li>
 </ul>
 </div>
-<figure class="f1"><img alt="Celular en vertical con la foto de una montaña y fotos impresas en fila detrás de él" height="788" src="../assets/hero.jpg" width="1400"/></figure>
+<figure class="f1"><img alt="Celular en vertical con la foto de una montaña y fotos impresas en fila detrás" height="788" src="../assets/hero.jpg" width="1400"/></figure>
 </div></header>
 
 <main id="conteudo">
@@ -598,8 +599,8 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <h4>Cambia el inicio y mira qué encuentra la persona en el primer segundo</h4>
 <div class="ops" data-grupo role="group" aria-label="cómo empieza el short"><button type="button" data-ver="a">Desde el inicio del viaje</button><button type="button" data-ver="b">Desde el momento fuerte</button></div>
 <div aria-live="polite">
-<div class="cx" data-caso="a"><div class="duo"><img alt="Cuadro del short con la frase: En octubre de 2008, Nei fue a conocer Quebec" height="960" loading="lazy" src="../assets/l1-a.jpg" width="540"><div><h5>Empieza con información</h5><p>La frase es verdadera, pero todavía no ha pasado nada. La persona no tiene motivo para esperar la siguiente.</p></div></div></div>
-<div class="cx" data-caso="b"><div class="duo"><img alt="Cuadro del short con el titular: Apareció un fantasma" height="960" loading="lazy" src="../assets/l1-b.jpg" width="540"><div><h5>Empieza con una pregunta en la cabeza</h5><p>¿Qué fantasma? La frase cuenta algo que pasó y deja la respuesta para el video largo.</p></div></div></div>
+<div class="cx" data-caso="a"><div class="duo"><img alt="Cuadro del short con la frase: En octubre de 2008, Nei fue a conocer Quebec" height="960" loading="lazy" src="../assets/l1-a-es.jpg" width="540"><div><h5>Empieza con información</h5><p>La frase es verdadera, pero todavía no ha pasado nada. La persona no tiene motivo para esperar la siguiente.</p></div></div></div>
+<div class="cx" data-caso="b"><div class="duo"><img alt="Cuadro del short con el titular: Apareció un fantasma" height="960" loading="lazy" src="../assets/l1-b-es.jpg" width="540"><div><h5>Empieza con una pregunta en la cabeza</h5><p>¿Qué fantasma? La frase cuenta algo que pasó y deja la respuesta para el video largo.</p></div></div></div>
 </div>
 </div>
 <div class="faca-cab"><p class="kicker">Cómo hacerlo</p>
@@ -630,8 +631,8 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <h4>Cambia el pie de foto y mira lo que la foto pasa a decir</h4>
 <div class="ops" data-grupo role="group" aria-label="el pie de foto"><button type="button" data-ver="a">Sin pie de foto</button><button type="button" data-ver="b">Con pie de foto</button></div>
 <div aria-live="polite">
-<div class="cx" data-caso="a"><div class="duo"><img alt="Fotograma del short con una foto del castillo de día y el titular: Apareció un fantasma, sin pie de foto" height="960" loading="lazy" src="../assets/l2-a.jpg" width="540"><div><h5>Parece que fue allí, de día</h5><p>La foto es del mismo viaje, pero de otro momento. Sin aviso, quien la ve cree que todo pasó en ese lugar y con esa luz.</p></div></div></div>
-<div class="cx" data-caso="b"><div class="duo"><img alt="El mismo fotograma con el pie de foto: foto de la tarde, antes de la cena" height="960" loading="lazy" src="../assets/l2-b.jpg" width="540"><div><h5>La persona sabe lo que está viendo</h5><p>La foto sigue sirviendo para crear ambiente, y el pie de foto dice de cuándo es. No se ocultó nada.</p></div></div></div>
+<div class="cx" data-caso="a"><div class="duo"><img alt="Fotograma del short con una foto del castillo de día y el titular: Apareció un fantasma, sin pie de foto" height="960" loading="lazy" src="../assets/l2-a-es.jpg" width="540"><div><h5>Parece que fue allí, de día</h5><p>La foto es del mismo viaje, pero de otro momento. Sin aviso, quien la ve cree que todo pasó en ese lugar y con esa luz.</p></div></div></div>
+<div class="cx" data-caso="b"><div class="duo"><img alt="El mismo fotograma con el pie de foto: foto de la tarde, antes de la cena" height="960" loading="lazy" src="../assets/l2-b-es.jpg" width="540"><div><h5>La persona sabe lo que está viendo</h5><p>La foto sigue sirviendo para crear ambiente, y el pie de foto dice de cuándo es. No se ocultó nada.</p></div></div></div>
 </div>
 </div>
 <div class="faca-cab"><p class="kicker">Cómo hacerlo</p>
@@ -662,8 +663,8 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <h4>Cambia el final y mira qué recuerda la persona</h4>
 <div class="ops" data-grupo role="group" aria-label="cómo termina el short"><button type="button" data-ver="a">Solo “sigue el canal”</button><button type="button" data-ver="b">Con la miniatura del video</button></div>
 <div aria-live="polite">
-<div class="cx" data-caso="a"><div class="duo"><img alt="Cuadro final solo con el texto: Sigue el canal" height="960" loading="lazy" src="../assets/l3-a.jpg" width="540"><div><h5>La persona no sabe qué buscar</h5><p>Llega al canal, ve decenas de videos y tiene que adivinar cuál es el de la historia.</p></div></div></div>
-<div class="cx" data-caso="b"><div class="duo"><img alt="Cuadro final con la miniatura del video largo, la duración, el título y el texto: Video completo en el canal" height="960" loading="lazy" src="../assets/l3-b.jpg" width="540"><div><h5>Reconoce la miniatura</h5><p>Son la misma imagen y el mismo título que están en el canal, con la duración. Así se puede encontrar entre los demás.</p></div></div></div>
+<div class="cx" data-caso="a"><div class="duo"><img alt="Cuadro final solo con el texto: Sigue el canal" height="960" loading="lazy" src="../assets/l3-a-es.jpg" width="540"><div><h5>La persona no sabe qué buscar</h5><p>Llega al canal, ve decenas de videos y tiene que adivinar cuál es el de la historia.</p></div></div></div>
+<div class="cx" data-caso="b"><div class="duo"><img alt="Cuadro final con la miniatura del video largo, la duración, el título y el texto: Video completo en el canal" height="960" loading="lazy" src="../assets/l3-b-es.jpg" width="540"><div><h5>Reconoce la miniatura</h5><p>Son la misma imagen y el mismo título que están en el canal, con la duración. Así se puede encontrar entre los demás.</p></div></div></div>
 </div>
 </div>
 <div class="faca-cab"><p class="kicker">Cómo hacerlo</p>
@@ -697,7 +698,7 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <p class="kicker">Preguntas importantes</p>
 <h2>Dos preguntas antes de armar el tuyo</h2>
 <div class="questao">
-<h3 class="q-tit">¿Corta mi video largo solo?</h3>
+<h3 class="q-tit"><span class="n">1</span>¿Corta mi video largo solo?</h3>
 <p class="sub">No. No abre tu video. Arma un short nuevo con las fotos y las frases que elijas.</p>
 <div class="duas">
 <div class="bloco">
@@ -720,7 +721,7 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <p class="analogia"><b>Como en el día a día:</b> la imprenta imprime la invitación, pero quien escribe el texto y elige la foto eres tú.</p>
 </div>
 <div class="questao">
-<h3 class="q-tit">¿Puedo usar cualquier foto?</h3>
+<h3 class="q-tit"><span class="n">2</span>¿Puedo usar cualquier foto?</h3>
 <p class="sub">Usa las tuyas, o las que el dueño autorizó. El programa no verifica eso.</p>
 <div class="duas">
 <div class="bloco">
@@ -780,9 +781,9 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 </div></section>
 
 <section id="kit"><div class="wrap">
-<p class="kicker">Qué viene en el kit</p>
+<p class="kicker">Qué trae el kit</p>
 <h2>Todo lo que recibes, en una lista</h2>
-<p class="sub">Este kit te sirve para hacer un short con las fotos que ya tienes y llevar a quien lo ve hasta tu video largo. Para eso, recibes todo lo que está en la lista de abajo. Es gratis y viene en una sola carpeta.</p>
+<p class="sub">Con este kit puedes hacer un short con las fotos que ya tienes. Así llevas a quien lo ve hasta tu video largo. Para eso, recibes todo lo que está en la lista de abajo. Es gratis y viene en una sola carpeta.</p>
 <div class="duas">
 <div class="bloco"><h3>El programa</h3><ul class="lista sim">
 <li><div><strong>Hoja de cuadros</strong><span>muestra el inicio y el final de cada escena en una sola imagen.</span></div></li>
@@ -792,8 +793,8 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <div class="bloco"><h3>Y lo que viene incluido</h3><ul class="lista sim">
 <li><div><strong>Ejemplo completo</strong><span>fotos, voz, portada y plan de un short de verdad.</span></div></li>
 <li><div><strong>Instrucción lista para tu IA</strong><span>instala, prueba y arma contigo el primer short.</span></div></li>
-<li><div><strong>Playbook</strong><span>muestra cómo crear desde cero y vincular un short a cada video nuevo.</span></div></li>
-<li><div><strong>Pruebas</strong><span>revisan en 7 casos si el video sale como debe.</span></div></li>
+<li><div><strong>Playbook</strong><span>muestra cómo crearlo desde cero y vincular un short a cada video nuevo.</span></div></li>
+<li><div><strong>Pruebas</strong><span>revisan en 8 casos si el video sale como debe.</span></div></li>
 </ul></div>
 </div>
 </div></section>
@@ -824,7 +825,7 @@ Genera la hoja de cuadros y muéstramela. Haz el video solo después de que yo a
 <div class="cartoes3">
 <div class="bloco"><h3>¿Solo quieres ver cómo queda?</h3><p class="mut">Mira el <a href="#exemplo">short de ejemplo</a> en esta página. No hay versión en línea del programa.</p></div>
 <div class="bloco"><h3>¿Dónde se descarga?</h3><p class="mut">No hay instalador: es una carpeta con el programa. El repositorio es <a href="https://github.com/inematds/short-tira" target="_blank" rel="noopener">github.com/inematds/short-tira</a>.</p></div>
-<div class="bloco"><h3>¿Tienes perfil técnico?</h3><p class="mut">Los comandos y los archivos están en el <a href="https://github.com/inematds/short-tira/blob/main/README.es.md" target="_blank" rel="noopener">README</a>. Para armarlo desde cero, consulta el <a href="https://github.com/inematds/short-tira/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">playbook</a>.</p></div>
+<div class="bloco"><h3>¿Tienes perfil técnico?</h3><p class="mut">Los comandos y los archivos están en el <a href="https://github.com/inematds/short-tira/blob/main/README.es.md" target="_blank" rel="noopener">README</a>. Para armarlo desde cero, consulta el <a href="https://github.com/inematds/short-tira/blob/main/PLAYBOOK.es.md" target="_blank" rel="noopener">playbook</a>.</p></div>
 </div>
 </div></div></section>
 
@@ -844,7 +845,7 @@ Genera la hoja de cuadros y muéstramela. Haz el video solo después de que yo a
 <p class="kicker">Medido</p>
 <h2>Lo que ya se comprobó</h2>
 <div class="numeros">
-<div class="numero"><b>7 de 7</b><span>pruebas del kit aprobadas el 26 de diciembre de 2026: una foto a la vez, texto fuera de la foto, palabras en orden, tiempo sin voz, hoja, mensajes de error y el video final.</span></div>
+<div class="numero"><b>8 de 8</b><span>pruebas del kit aprobadas el 26 de diciembre de 2026: una foto a la vez, texto fuera de la foto, palabras en orden, tiempo sin voz, hoja, mensajes de error, protección de tus archivos y el video final.</span></div>
 <div class="numero"><b>16,4 s</b><span>dura el short de ejemplo, con tres fotos y la portada del video.</span></div>
 <div class="numero"><b>11 s</b><span>tardó en grabarse ese video en una computadora de escritorio potente. En una laptop común tarda más.</span></div>
 </div>
@@ -867,7 +868,7 @@ Genera la hoja de cuadros y muéstramela. Haz el video solo después de que yo a
 <h2>¿Qué video tuyo merecía un short y todavía no lo tiene?</h2>
 <p>La guía y el kit están gratis en inema.club, directo en internet.</p>
 <div class="cta"><a class="btn" href="#comecar">Copiar la instrucción y empezar</a></div>
-<p class="tresv"><a href="https://github.com/inematds/short-tira/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">Crear desde cero (playbook)</a> · <a href="https://github.com/inematds/short-tira" target="_blank" rel="noopener">El kit en GitHub</a></p>
+<p class="tresv"><a href="https://github.com/inematds/short-tira/blob/main/PLAYBOOK.es.md" target="_blank" rel="noopener">Crear desde cero (playbook)</a> · <a href="https://github.com/inematds/short-tira" target="_blank" rel="noopener">El kit en GitHub</a></p>
 </div></section>
 
 </main>

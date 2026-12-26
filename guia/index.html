@@ -486,6 +486,7 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 /* desenho pronto: .ops[data-grupo] com botões data-ver, e um [data-caso] para cada combinação */
 .lab [data-grupo]+[data-grupo]{margin-top:10px}.lab [data-caso]{margin-top:18px}.lab [data-caso] p{margin:8px 0 0;max-width:42em}
 #custos .cu-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:24px}#custos .cu-c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0}#custos .cu-c h3{margin:0 0 8px;font-size:1.05rem}#custos .cu-c p{margin:0;color:var(--mut)}#custos .cu-t{margin-top:24px;border:1px solid var(--line);border-radius:14px;overflow:hidden}#custos table{width:100%;min-width:0;border-collapse:collapse;margin:0}#custos th,#custos td{text-align:left;vertical-align:top;padding:12px 14px;border:0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}#custos tr:last-child td{border-bottom:0}#custos td:nth-child(n+3){color:var(--mut)}#custos .cu-n{margin-top:16px;color:var(--mut)}@media(max-width:640px){#custos tr:first-child{display:none}#custos tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}#custos tr:last-child{border-bottom:0}#custos td{display:block;padding:2px 0;border:0}#custos td:first-child{font-weight:700}#custos td:nth-child(n+3)::before{content:attr(data-l) ': ';font-weight:600}}#custos code{display:inline-block;max-width:100%;overflow-wrap:anywhere}
+#importantes h2+.questao{margin-top:30px}
 .ex{display:block;width:min(100%,330px);height:auto;aspect-ratio:9/16;background:#000;border-radius:14px;margin:18px 0 8px}
 .duo{display:grid;grid-template-columns:200px minmax(0,1fr);gap:22px;align-items:center}.duo img{width:100%;height:auto;border-radius:10px;display:block}
 @media(max-width:560px){.duo{grid-template-columns:1fr}.duo img{max-width:210px}}
@@ -509,7 +510,7 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <div class="h-top">
 <h1>
 <span class="marcao"><span class="nm">Short em tira</span> <span class="esp">Fotos e frases viram um vídeo vertical</span></span><span class="vh">: </span>
-<span class="manchete"><span class="l">Seu vídeo longo está pronto.</span> <span class="l">Pouca gente chega até ele.</span> <span class="l">Faça um short que mostra o caminho.</span></span>
+<span class="manchete"><span class="l">Seu vídeo longo está pronto.</span> <span class="l">Pouca gente chega até ele.</span> <span class="l">Faça um short que leva até lá.</span></span>
 </h1>
 <p class="lead">Você escolhe três ou quatro fotos e escreve frases curtas. O Short em tira monta um vídeo vertical de 15 a 25 segundos, que termina com a capa e o título do seu vídeo longo.</p>
 </div>
@@ -695,7 +696,7 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <p class="kicker">Questões importantes</p>
 <h2>Duas perguntas antes de montar o seu</h2>
 <div class="questao">
-<h3 class="q-tit">Ele corta o meu vídeo longo sozinho?</h3>
+<h3 class="q-tit"><span class="n">1</span>Ele corta o meu vídeo longo sozinho?</h3>
 <p class="sub">Não. Ele não abre o seu vídeo. Ele monta um short novo com as fotos e as frases que você escolher.</p>
 <div class="duas">
 <div class="bloco">
@@ -718,7 +719,7 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <p class="analogia"><b>Como no dia a dia:</b> a gráfica imprime o convite, mas quem escreve o texto e escolhe a foto é você.</p>
 </div>
 <div class="questao">
-<h3 class="q-tit">Posso usar qualquer foto?</h3>
+<h3 class="q-tit"><span class="n">2</span>Posso usar qualquer foto?</h3>
 <p class="sub">Use as suas, ou as que o dono autorizou. O programa não verifica isso.</p>
 <div class="duas">
 <div class="bloco">
@@ -791,7 +792,7 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <li><div><strong>Exemplo completo</strong><span>fotos, voz, capa e plano de um short de verdade.</span></div></li>
 <li><div><strong>Pedido pronto para a sua IA</strong><span>instala, testa e monta o primeiro short com você.</span></div></li>
 <li><div><strong>Playbook</strong><span>mostra como construir do zero e ligar um short a cada vídeo novo.</span></div></li>
-<li><div><strong>Testes</strong><span>conferem em 7 casos se o vídeo sai do jeito certo.</span></div></li>
+<li><div><strong>Testes</strong><span>conferem em 8 casos se o vídeo sai do jeito certo.</span></div></li>
 </ul></div>
 </div>
 </div></section>
@@ -837,7 +838,7 @@ Gere a folha de quadros e me mostre. Só faça o vídeo depois que eu aprovar a 
 <p class="kicker">Medido</p>
 <h2>O que já foi conferido</h2>
 <div class="numeros">
-<div class="numero"><b>7 de 7</b><span>testes do kit passando em 26/12/2026: uma foto por vez, texto fora da foto, palavras em ordem, tempo sem voz, folha, mensagens de erro e o vídeo final.</span></div>
+<div class="numero"><b>8 de 8</b><span>testes do kit passando em 26/12/2026: uma foto por vez, texto fora da foto, palavras em ordem, tempo sem voz, folha, mensagens de erro, proteção dos seus arquivos e o vídeo final.</span></div>
 <div class="numero"><b>16,4 s</b><span>dura o short de exemplo, com três fotos e a capa do vídeo.</span></div>
 <div class="numero"><b>11 s</b><span>levou para gravar esse vídeo num computador de mesa potente. Num notebook comum demora mais.</span></div>
 </div>
