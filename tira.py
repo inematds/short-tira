@@ -22,7 +22,7 @@ from PIL import Image, ImageDraw, ImageFont, ImageOps
 AQUI = Path(__file__).resolve().parent
 W, H, FPS, SR = 1080, 1920, 30, 44100
 TOPO, FOTO = 236, 770            # cabeçalho fixo e altura da foto
-PASSO = H - TOPO                 # uma parada ocupa a tela toda: a próxima foto só aparece quando a tira rola
+PASSO = H - TOPO + FOTO          # a foto sai inteira por cima antes de a próxima entrar por baixo, mesmo na rolagem
 X0, X1 = 64, 944                 # à direita de 944 ficam os botões do YouTube
 Y_FIM = FOTO + 556               # abaixo disto o YouTube escreve o título
 ROLA = .52                       # segundos de rolagem

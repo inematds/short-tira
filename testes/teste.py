@@ -34,6 +34,26 @@ class Tira(unittest.TestCase):
         q = tira.quadro(J, J["P"][1]["fim"] - .5)
         self.assertEqual({q.getpixel((x, y)) for x in (10, 540, 1070) for y in (1700, 1800, 1919)}, {tira.PRETO})
 
+    def test_a_troca_nunca_mostra_duas_fotos(self):
+        """fotos de cor lisa: em nenhum quadro da rolagem as duas cores aparecem juntas"""
+        from PIL import Image
+        with tempfile.TemporaryDirectory() as t:
+            cores = ((255, 0, 0), (0, 255, 0), (0, 0, 255))
+            def lisas(J):
+                for i, p in enumerate(J["paradas"]):
+                    a = Path(t) / f"{i}.png"
+                    Image.new("RGB", (1200, 800), cores[i % 3]).save(a)
+                    p["foto"] = str(a)
+            J = tira.carrega(self.plano(t, lisas))
+            for p in J["P"][1:-1]:
+                viu = set()
+                for n in range(int((p["t"] - tira.ROLA) * tira.FPS), int((p["t"] + tira.ROLA) * tira.FPS)):
+                    borda = tira.quadro(J, n / tira.FPS).crop((20, tira.TOPO, 21, tira.H))   # à esquerda do texto
+                    juntas = {c for px in borda.getdata() for c in range(3) if px[c] > 30 and px[c] == max(px) and min(px) < 15}
+                    self.assertLessEqual(len(juntas), 1, f"duas fotos no segundo {n / tira.FPS:.2f}")
+                    viu |= juntas
+                self.assertEqual(len(viu), 2)       # a troca aconteceu dentro da janela medida
+
     def test_texto_fora_da_foto(self):
         J = tira.carrega(EX)
         self.assertGreater(tira.TOPO + tira.FOTO, 1000)

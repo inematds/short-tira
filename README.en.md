@@ -100,7 +100,7 @@ python3 tira.py exemplo/short.json --render    # exemplo/short.mp4 and exemplo/s
 
 ### Tests
 
-`python3 testes/teste.py` runs 8 cases: one photo at a time, text off the photo, words in order, timing without voice, frame sheet, error messages, protection of your files and the example MP4.
+`python3 testes/teste.py` runs 9 cases: one photo at a time, text off the photo, words in order, timing without voice, frame sheet, error messages, protection of your files and the example MP4.
 
 ## The process, from start to finish
 

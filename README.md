@@ -100,7 +100,7 @@ python3 tira.py exemplo/short.json --render    # exemplo/short.mp4 e exemplo/sho
 
 ### Testes
 
-`python3 testes/teste.py` roda 8 casos: uma foto por vez, texto fora da foto, palavras em ordem, tempo sem voz, folha, mensagens de erro, proteção dos seus arquivos e o MP4 do exemplo.
+`python3 testes/teste.py` roda 9 casos: uma foto por vez, texto fora da foto, palavras em ordem, tempo sem voz, folha, mensagens de erro, proteção dos seus arquivos e o MP4 do exemplo.
 
 ## O processo, do início ao fim
 
