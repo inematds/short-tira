@@ -53,7 +53,7 @@ python3 -m venv .venv && . .venv/bin/activate
 pip install -r requirements.txt
 python3 testes/teste.py
 python3 tira.py exemplo/short.json --folha     # exemplo/folha.jpg
-python3 tira.py exemplo/short.json --render    # exemplo/short.mp4 e exemplo/capa.jpg do short
+python3 tira.py exemplo/short.json --render    # exemplo/short.mp4 e exemplo/short-capa.jpg
 ```
 
 `--saida <pasta>` muda onde os arquivos são gravados.
@@ -93,7 +93,7 @@ python3 tira.py exemplo/short.json --render    # exemplo/short.mp4 e exemplo/cap
 
 ### Testes
 
-`python3 testes/teste.py` roda 7 casos: uma foto por vez, texto fora da foto, palavras em ordem, tempo sem voz, folha, mensagens de erro e o MP4 do exemplo.
+`python3 testes/teste.py` roda 8 casos: uma foto por vez, texto fora da foto, palavras em ordem, tempo sem voz, folha, mensagens de erro, proteção dos seus arquivos e o MP4 do exemplo.
 
 ## O processo, do início ao fim
 

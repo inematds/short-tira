@@ -5,7 +5,7 @@ Uma foto por vez, na largura toda. O texto fica sempre fora da foto. Quando a fr
 No fim, a capa do vídeo longo aparece num tocador, com a duração de verdade.
 
     python3 tira.py exemplo/short.json --folha     quadros para conferir (folha.jpg), em segundos
-    python3 tira.py exemplo/short.json --render    short.mp4 e capa.jpg
+    python3 tira.py exemplo/short.json --render    short.mp4 e short-capa.jpg
     python3 tira.py exemplo/short.json --alinha    mede na voz a hora de cada palavra (precisa do openai-whisper)
 
 Sem voz gravada, o tempo de cada parada sai do tamanho da frase. Precisa de Python 3.10+, ffmpeg, Pillow, NumPy e OpenCV.
@@ -367,8 +367,17 @@ def trecho(a):
     return sai
 
 
+def protege(J, *saidas):
+    """nunca gravar por cima de um arquivo que o plano usa"""
+    usa = {Path(p[k]).resolve() for p in J["P"] for k in ("foto", "capa", "voz") if p.get(k)} | ({Path(J["musica"]).resolve()} if J.get("musica") else set())
+    for s in saidas:
+        if s.resolve() in usa:
+            erro(f"{s.name} é um dos arquivos do seu plano: mude o nome dele ou use --saida com outra pasta")
+
+
 def render(arq, sai):
-    J, n = carrega(arq), 0
+    J = carrega(arq)
+    protege(J, sai / "short.mp4", sai / "short-capa.jpg")
     n = int(J["total"] * FPS)
     proc = min(6, os.cpu_count() or 1)
     partes = proc * 2
@@ -383,12 +392,13 @@ def render(arq, sai):
         novo = sai / "novo.mp4"
         subprocess.run(cmd + ["-c:v", "libx264", "-preset", "medium", "-crf", "18", "-pix_fmt", "yuv420p", "-r", str(FPS), "-t", str(n / FPS), "-movflags", "+faststart", str(novo)], check=True)
         os.replace(novo, sai / "short.mp4")
-    quadro(J, 0).save(sai / "capa.jpg", quality=90)
+    quadro(J, 0).save(sai / "short-capa.jpg", quality=90)
     print(f"pronto: {sai / 'short.mp4'} ({n / FPS:.1f} s{'' if tem else ', sem som'})")
 
 
 def folha(arq, sai):
     J = carrega(arq)
+    protege(J, sai / "folha.jpg")
     ts = sorted({round(x, 2) for i, p in enumerate(J["P"]) for x in ((p["t"] + (.4 if i else 0)), (J["P"][i + 1]["t"] - .4 if i + 1 < len(J["P"]) else J["total"] - .3))})
     c = min(5, len(ts))
     S = Image.new("RGB", (c * 370, math.ceil(len(ts) / c) * 680), (60, 60, 60))

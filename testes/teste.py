@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Testes do short "tira", sem rede e sem IA. Rodar: python3 testes/teste.py"""
-import json, subprocess, sys, tempfile, unittest
+import hashlib, json, subprocess, sys, tempfile, unittest
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
@@ -68,11 +68,23 @@ class Tira(unittest.TestCase):
                 self.assertNotEqual(rc, 0)
                 self.assertIn(espera, txt)
 
+    def test_nao_grava_por_cima_do_material(self):
+        def capa(J): J["fecho"]["capa"] = "short-capa.jpg"
+        with tempfile.TemporaryDirectory() as t:
+            a = self.plano(t, capa)
+            Path(t, "short-capa.jpg").write_bytes((EX.parent / "capa.jpg").read_bytes())
+            rc, txt = roda(a, "--render")
+            self.assertNotEqual(rc, 0)
+            self.assertIn("arquivos do seu plano", txt)
+
     def test_render(self):
         """o MP4 do exemplo: tamanho, duração e som"""
         with tempfile.TemporaryDirectory() as t:
+            soma = lambda: {a.name: hashlib.md5(a.read_bytes()).hexdigest() for a in [EX, EX.parent / "capa.jpg", *EX.parent.glob("fotos/*"), *EX.parent.glob("voz/*")]}
+            antes = soma()
             rc, txt = roda(EX, "--render", "--saida", t)
             self.assertEqual(rc, 0, txt)
+            self.assertEqual(antes, soma())
             i = json.loads(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "stream=codec_type,width,height:format=duration", "-of", "json", f"{t}/short.mp4"], capture_output=True, text=True).stdout)
             v = next(s for s in i["streams"] if s["codec_type"] == "video")
             self.assertEqual((v["width"], v["height"]), (1080, 1920))
